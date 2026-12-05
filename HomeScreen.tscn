@@ -1,0 +1,89 @@
+[gd_scene format=3 uid="uid://t4wp5ch4l8q8"]
+
+[ext_resource type="Script" uid="uid://bxbgpbq1445hx" path="res://home_screen.gd" id="1_bu243"]
+[ext_resource type="Texture2D" uid="uid://c7o8pyxn8snfs" path="res://16x16/1 Backgrounds/4/Night/3.png" id="2_4d5n3"]
+[ext_resource type="Texture2D" uid="uid://hhcue60cjemn" path="res://16x16/1 Backgrounds/6/Night/3.png" id="3_wrh72"]
+[ext_resource type="Texture2D" uid="uid://c6t1nig8y8rvf" path="res://16x16/1 Backgrounds/6/Night/5.png" id="4_02tn6"]
+[ext_resource type="Texture2D" uid="uid://dyu48nqk6tggf" path="res://16x16/1 Backgrounds/8/Night/3.png" id="5_1mjbj"]
+[ext_resource type="Texture2D" uid="uid://cd2aiwufrupqg" path="res://16x16/1 Backgrounds/8/Night/5.png" id="6_sw4dy"]
+[ext_resource type="Texture2D" uid="uid://63n0vykvnbbk" path="res://16x16/1 Backgrounds/4/Night/5.png" id="7_5aen8"]
+[ext_resource type="Texture2D" uid="uid://brqwex26n3b8u" path="res://Logo Style Remix Poster (2).png" id="8_wrh72"]
+
+[node name="HomeScreen" type="Control" unique_id=885196923]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_bu243")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=60324151]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.003
+anchor_right = 1.0
+anchor_bottom = 0.99000007
+offset_top = -0.16000009
+offset_bottom = 0.19995117
+color = Color(0.5019608, 0.5019608, 0.5019608, 1)
+
+[node name="11" type="Sprite2D" parent="." unique_id=1779830142]
+position = Vector2(719, 570)
+texture = ExtResource("2_4d5n3")
+
+[node name="3" type="Sprite2D" parent="." unique_id=154452602]
+position = Vector2(977, 566)
+scale = Vector2(1.0625, 1.0679013)
+texture = ExtResource("3_wrh72")
+
+[node name="5" type="Sprite2D" parent="." unique_id=1659669221]
+position = Vector2(1014, 574)
+texture = ExtResource("4_02tn6")
+
+[node name="6" type="Sprite2D" parent="." unique_id=1453324657]
+position = Vector2(400, 584)
+texture = ExtResource("5_1mjbj")
+
+[node name="8" type="Sprite2D" parent="." unique_id=1436422197]
+position = Vector2(273, 578)
+texture = ExtResource("6_sw4dy")
+
+[node name="9" type="Sprite2D" parent="." unique_id=1528163211]
+position = Vector2(694, 632)
+texture = ExtResource("7_5aen8")
+
+[node name="Button" type="Button" parent="." unique_id=1136119390]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.43400002
+anchor_top = 0.46400002
+anchor_right = 0.577
+anchor_bottom = 0.59000003
+offset_left = -84.52002
+offset_top = -9.080017
+offset_right = 70.43994
+offset_bottom = -22.800018
+text = "StoryMode"
+
+[node name="Button2" type="Button" parent="." unique_id=1450464368]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.36800003
+anchor_top = 0.6
+anchor_right = 0.63000005
+anchor_bottom = 0.735
+offset_left = -0.040039063
+offset_top = -3.0517578e-05
+offset_right = 0.59991455
+offset_bottom = -0.2000122
+text = "FreePlay"
+
+[node name="LogoStyleRemixPoster(2)" type="Sprite2D" parent="." unique_id=874691470]
+texture_filter = 1
+position = Vector2(619.75, 375.49997)
+scale = Vector2(0.7783171, 0.8899449)
+texture = ExtResource("8_wrh72")
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]
